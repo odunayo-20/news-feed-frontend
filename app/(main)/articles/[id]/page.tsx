@@ -110,7 +110,7 @@ export default function ArticleDetailPage() {
     <>
 
       {/* Header */}
-      
+
 
       {/* Main Content */}
       <main className="container mx-auto px-4 py-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
@@ -161,7 +161,11 @@ export default function ArticleDetailPage() {
                 {article.summary}
               </blockquote>
             )}
-            <p>{article.content || 'Article content would be displayed here.'}</p>
+            <p>{article.content || article.description || 'Article content would be displayed here.'}</p>
+          </div>
+
+          <div>
+            <a href={article.url} target='_blank'>Read More</a>
           </div>
 
           {/* Tags and Share */}
@@ -277,7 +281,7 @@ export default function ArticleDetailPage() {
       </main>
 
       {/* Footer */}
-     
+
     </>
   );
 }
