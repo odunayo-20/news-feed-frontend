@@ -37,8 +37,9 @@ export default function PreferencesPage() {
   ];
 
   const commonTopics = [
-    'Politics', 'Business', 'Technology', 'Markets', 'Global Affairs',
-    'Defense', 'Economics', 'Innovation', 'Intelligence', 'Policy'
+    'Politics', 'Business', 'Technology',
+    'Defense', 'Economics', 'Health', 'Environment',
+    'Entertainment'
   ];
 
   // Live EST Clock

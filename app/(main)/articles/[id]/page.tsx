@@ -156,12 +156,12 @@ export default function ArticleDetailPage() {
 
           {/* Article Content */}
           <div className="prose prose-invert max-w-none text-slate-300 text-base md:text-lg leading-relaxed font-sans space-y-6">
-            {article.summary && (
+            {article.description && (
               <blockquote className="border-l-2 border-gold-500 bg-presidential-950 p-6 italic font-serif text-xl text-slate-200 my-8">
-                {article.summary}
+                {article.description}
               </blockquote>
             )}
-            <p>{article.content || article.description || 'Article content would be displayed here.'}</p>
+            <p>{article.content || 'Article content would be displayed here.'}</p>
           </div>
 
           <div>
